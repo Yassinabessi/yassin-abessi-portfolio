@@ -6,7 +6,7 @@ function App() {
       {/* ================= GLOBAL PHOTO BACKGROUND ================= */}
       <div className="global-photo-background">
         <div className="global-photo-orbit">
-          <img src="/assets/Yassin.jpg" alt="" />
+          <img src="/assets/yassin abessi.jpeg" alt="" />
         </div>
       </div>
 
@@ -98,7 +98,7 @@ function App() {
 
               <div className="portrait-container">
                 <img
-                  src="/assets/Yassin.jpg"
+                  src="/assets/yassin abessi.jpeg"
                   alt="Yassin Abessi"
                   className="portrait"
                 />
@@ -794,6 +794,38 @@ function App() {
       </div>
 
     </article>
+
+  
+{/* CYBERFORGE */}
+<article className="certification-card">
+
+  <div className="certification-image">
+    <img
+      src="/assets/cyberforge.jpeg"
+      alt="CyberForge Cybersecurity Training and CTF"
+    />
+  </div>
+
+  <div className="certification-content">
+    <span className="certification-label">
+      CYBERFORGE | ENSIT
+    </span>
+
+    <h3>Cybersecurity Training & CTF</h3>
+
+    <p>
+      Training covering cybersecurity fundamentals,
+      digital threats, and practical security concepts
+      through Capture The Flag (CTF) challenges.
+    </p>
+
+    <span className="certification-status">
+      ✓ Training & CTF Participation
+    </span>
+  </div>
+
+</article>
+
   </div>
 
 </section>
